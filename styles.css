@@ -1,0 +1,147 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #e0f2f1; /* soft light teal for body */
+}
+
+/* Header & Navbar - keep same */
+header {
+  background: linear-gradient(90deg, #0d6efd, #6610f2);
+  color: white;
+  padding: 1.5rem 0;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.3rem;
+}
+
+header p {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+nav {
+  margin-top: 0.5rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: bold;
+  padding: 0.3rem 0.5rem;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+nav a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+nav {
+  border-bottom: none;
+}
+
+/* Sections - soft green gradient */
+main {
+  width: 90%;
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+section {
+  margin-bottom: 3rem;
+  padding: 2rem;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #a8e6cf, #dcedc1); /* soft green gradient */
+  color: #333; /* dark text for readability */
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+}
+
+section h2 {
+  margin-bottom: 1rem;
+  color: #00695c; /* darker green heading */
+}
+
+/* Skills list */
+.skills-list {
+  list-style: square;
+  margin-left: 1.5rem;
+}
+
+/* Project cards */
+.project-card {
+  background: rgba(255, 255, 255, 0.6); /* soft white */
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 10px;
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.project-card h3,
+.project-card p {
+  color: #00695c; /* dark green for readability */
+}
+
+/* Project buttons & links */
+.project-card .btn,
+.project-card a {
+  color: #00695c; /* dark green text */
+  font-weight: bold;
+  text-decoration: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 5px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.project-card .btn:hover,
+.project-card a:hover {
+  color: #004d40; /* darker green on hover */
+}
+
+/* Footer - keep same */
+footer {
+  background: linear-gradient(90deg, #0d6efd, #6610f2);
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: 2rem;
+  border-radius: 10px 10px 0 0;
+}
+
+/* Media Query for mobile */
+@media (max-width: 768px) {
+  nav a {
+    display: block;
+    margin: 0.5rem 0;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+
+  section {
+    padding: 1.5rem;
+  }
+
+  .project-card .btn {
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+}
