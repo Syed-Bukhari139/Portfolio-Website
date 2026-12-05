@@ -1,111 +1,460 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Syed Bukhari | Aspiring Full Stack Developer</title>
-        <link rel="stylesheet" href="styles.css">
-    </head>
+<head>
+    <!-- Basic page settings and SEO metadata -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Syed Bukhari - Full Stack Developer Portfolio">
 
-    <body>
-        <header>
-        <h1>Syed Bukhari</h1>
-        <p>
-         <strong>Aspiring Full Stack Developer</strong>
-        </p>
-        <nav>
-            <a href="#about">About Me</a>
-            |
+    <title>Syed Bukhari | Full Stack Developer</title>
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts: typography for the portfolio -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ==========================================
+     HEADER & NAVIGATION
+     Main site navigation and contact link
+========================================== -->
+<header class="header">
+    <nav class="navbar container">
+
+        <!-- Brand / Logo -->
+        <a href="#home" class="logo">SB<span>.</span></a>
+
+        <!-- Navigation links to page sections -->
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
             <a href="#skills">Skills</a>
-            |
             <a href="#projects">Projects</a>
-            |
-            <a href="#roadmap">Roadmap</a>
-            |
+            <a href="#certifications">Certifications</a>
             <a href="#contact">Contact</a>
-        </nav>
-        </header>
-        <hr>
-        <main>
-        <section>
-            <h2>Welcome to My Portfolio</h2>
-            <p>I am currently learning Web Development and working towards becoming a Full Stack Developer.</p>
-            <p>I build structured websites using HTML and continuously improve my skills.</p>
-        </section>
-        <hr> 
-       <section id="about">
-        <h2>About Me</h2>
-        <p>I am passionate about web development and currently focused on Responsive Web Design. My goal is to master frontend and backend technologies to become a professional Full Stack Developer.</p>
-       </section>
-       <hr>
+        </div>
 
-       <section id="skills">
-        <h2>Current Skills</h2>
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>Git & GitHub</li>
-            <li>JavaScript(Learning)</li>
-        </ul>
-        <h3>Upcoming Skills</h3>
-        <ul>
-            <li>Frontend Libraries</li>
-            <li>Python</li>
-            <li>Databases</li>
-            <li>Backend Development & APIs</li>
-        </ul>
-       </section>
-       <hr>
+        <!-- Quick contact navigation -->
+        <a href="#contact" class="nav-button">Let's Talk ↗</a>
+    </nav>
+</header>
 
-       <section id="projects">
-        <article>
-        <h2>My Projects</h2>
-        <h3>Simple HTML websites</h3>
-        <p>A structured static website built using only HTML.</p>
-        <a href="#" target="_blank">Live Demo</a>
-        |
-        <a href="#" target="_blank">GitHub Repository</a>
-         </article>
+<main>
 
-        <!--Upload html projects-->
-        <article>
-        <h3>HTML Form Projects</h3>
-        <p>A complete HTML form with multiple input fields.</p>
-        
-        <a href="#" target="_blank">Live Demo</a>
-        |
-        <a href="#" target="_blank">GitHub Repository</a>
+<!-- ==========================================
+     HERO SECTION
+     Introduction, professional headline and
+     primary calls to action
+========================================== -->
+<section class="hero container page-section active" id="home">
+
+    <div class="hero-content">
+
+        <!-- Availability status -->
+        <p class="eyebrow">
+            <span class="status-dot"></span>
+            AVAILABLE FOR OPPORTUNITIES
+        </p>
+
+        <!-- Main introduction -->
+        <h1>
+            Building digital<br>
+            experiences with<br>
+            <span>code & creativity.</span>
+        </h1>
+
+        <p class="hero-description">
+            Hi, I'm Syed Bukhari — a Full Stack Developer focused on
+            building practical, responsive and user-friendly web applications.
+        </p>
+
+        <!-- Primary navigation actions -->
+        <div class="hero-actions">
+            <a href="#projects" class="button button-primary">Explore My Work ↗</a>
+            <a href="#contact" class="button button-outline">Get In Touch</a>
+        </div>
+
+        <!-- External profile and email links -->
+        <div class="hero-socials">
+            <a href="https://github.com/Syed-Bukhari139" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <span>·</span>
+            <a href="mailto:farooq.mtg@hotmail.com">Email ↗</a>
+        </div>
+    </div>
+
+    <!-- Decorative developer code illustration -->
+    <div class="hero-visual">
+        <div class="visual-glow"></div>
+
+        <div class="code-card">
+            <div class="code-card-top">
+                <div class="window-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <span>developer.js</span>
+            </div>
+
+            <!-- Example code displayed as a visual element -->
+            <div class="code-content">
+                <p><span class="code-purple">const</span> developer = {</p>
+                <p class="code-indent">name: <span class="code-green">'Syed Bukhari'</span>,</p>
+                <p class="code-indent">role: <span class="code-green">'Full Stack Developer'</span>,</p>
+                <p class="code-indent">passion: <span class="code-green">'Building solutions'</span></p>
+                <p>};</p>
+                <p class="code-cursor">_</p>
+            </div>
+        </div>
+
+        <!-- Floating technology labels -->
+        <div class="floating-tag tag-one">React & TypeScript</div>
+        <div class="floating-tag tag-two">Node.js & PostgreSQL</div>
+    </div>
+</section>
+
+<!-- ==========================================
+     ABOUT SECTION
+     Developer background, experience and goals
+========================================== -->
+<section class="about section container page-section" id="about">
+
+    <div class="section-heading">
+        <p class="eyebrow">01 — ABOUT ME</p>
+        <h2>Turning ideas into<br><span>working solutions.</span></h2>
+    </div>
+
+    <div class="about-content">
+        <p>
+            I'm a developer passionate about creating useful web applications
+            and solving real-world problems through technology.
+        </p>
+
+        <p>
+            I've completed the freeCodeCamp Full-Stack Developer curriculum
+            and built StockFlow, a full-stack inventory and order management
+            platform. I enjoy learning new technologies, writing clean code
+            and continuously improving my development skills.
+        </p>
+
+        <!-- Link to developer's GitHub profile -->
+        <a href="https://github.com/Syed-Bukhari139" target="_blank" rel="noopener noreferrer" class="text-link">
+            Explore my GitHub ↗
+        </a>
+    </div>
+</section>
+
+<!-- ==========================================
+     SKILLS SECTION
+     Programming languages, frameworks and tools
+========================================== -->
+<section class="skills section page-section" id="skills">
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="eyebrow">02 — MY TOOLKIT</p>
+            <h2>Technologies I <span>work with.</span></h2>
+            <p class="section-description">
+                Technologies and tools used across my development
+                projects and completed learning curricula.
+            </p>
+        </div>
+
+        <!-- Group technical skills by development area -->
+        <div class="skills-grid">
+
+            <!-- Programming languages -->
+            <article class="skill-card">
+                <span>01</span>
+                <h3>Programming Languages</h3>
+                <p>JavaScript · Python · TypeScript · Ruby</p>
+            </article>
+
+            <!-- Frontend technologies -->
+            <article class="skill-card">
+                <span>02</span>
+                <h3>Frontend Development</h3>
+                <p>HTML · CSS · React · Tailwind CSS</p>
+            </article>
+
+            <!-- Backend technologies and frameworks -->
+            <article class="skill-card">
+                <span>03</span>
+                <h3>Backend Development</h3>
+                <p>Node.js · Express.js · Ruby on Rails · REST APIs</p>
+            </article>
+
+            <!-- Database technologies -->
+            <article class="skill-card">
+                <span>04</span>
+                <h3>Databases</h3>
+                <p>PostgreSQL · SQLite3 · SQL</p>
+            </article>
+
+            <!-- Development tools and testing -->
+            <article class="skill-card">
+                <span>05</span>
+                <h3>Tools & Testing</h3>
+                <p>Git · GitHub · Jest · Supertest · Postman</p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+     PROJECTS SECTION
+     Featured full-stack project and other work
+========================================== -->
+<section class="projects section container page-section" id="projects">
+
+    <div class="section-heading">
+        <p class="eyebrow">03 — SELECTED WORK</p>
+        <h2>Projects built with <span>purpose.</span></h2>
+        <p class="section-description">
+            A selection of full-stack applications built using modern web technologies.
+        </p>
+    </div>
+
+    <!-- Featured project: StockFlow -->
+    <article class="project-card featured-project">
+
+        <div class="project-image">
+            <img
+                src="https://raw.githubusercontent.com/Syed-Bukhari139/StockFlow/main/screenshots/dashboard.png"
+                alt="StockFlow inventory management dashboard"
+                loading="lazy"
+            >
+            <span class="project-label">FEATURED PROJECT</span>
+        </div>
+
+        <div class="project-info">
+            <p class="project-number">01 / FULL STACK APPLICATION</p>
+            <h3>StockFlow</h3>
+
+            <p>
+                A full-stack inventory and order management platform.
+                Includes authentication, role-based access, product management,
+                stock tracking, customer records, order processing and audit logs.
+            </p>
+
+            <!-- Technologies used in StockFlow -->
+            <div class="project-tags">
+                <span>React</span>
+                <span>TypeScript</span>
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>PostgreSQL</span>
+            </div>
+
+            <!-- Live application and source code -->
+            <div class="project-links">
+                <a
+                    href="https://stockflow-1j6l.netlify.app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="button button-primary"
+                >Live Demo ↗</a>
+
+                <a
+                    href="https://github.com/Syed-Bukhari139/StockFlow"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="button button-outline"
+                >GitHub ↗</a>
+            </div>
+        </div>
+    </article>
+
+    <!-- Additional project: Support Ticket System -->
+    <div class="more-projects">
+
+        <article class="small-project">
+            <p class="project-number">02 / RUBY ON RAILS</p>
+            <h3>Support Ticket System</h3>
+
+            <p>
+                A support ticket management application built with Ruby on Rails.
+                Features user authentication, customer and support roles,
+                ticket creation and management, comments, status and priority
+                tracking, search, filtering and pagination.
+            </p>
+
+            <!-- Technologies used in Support Ticket System -->
+            <div class="project-tags">
+                <span>Ruby</span>
+                <span>Ruby on Rails</span>
+                <span>SQLite3</span>
+                <span>Tailwind CSS</span>
+                <span>Devise</span>
+            </div>
+
+            <!-- Project source code -->
+            <a
+                href="https://github.com/Syed-Bukhari139/support_ticket_system"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+            >View on GitHub ↗</a>
         </article>
-       </section>
-       <hr>
 
-       <section id="roadmap">
-        <h2>My Learning Roadmap</h2>
-        <ol>
-            <li>Responsive Web Design Certification</li>
-            <li>JavaScript Certification</li>
-            <li>Frontend Development Libraries Certification</li>
-            <li>Python Certification</li>
-            <li>Relational Databases Certification</li>
-            <li>Backend Development and APIs Certification</li>
-        </ol>
-            
-            
-       </section>
-       <hr>
-
-       <section id="contact">
-        <h2>Contact Me</h2>
-        <p>Email: farooq.mtg@hotmail.com</p>
-        <p>GitHub: https://github.com/Syed-Bukhari</p>
-       </section>
-       </main>
-       <hr>
-
-       <footer>
-        <p>© 2026 Syed Bukhari | Aspiring Full Stack Developer</p>
-       </footer>
+    </div>
+</section>
 
 
-    </body>        
-<html>
+<!-- ==========================================
+     CERTIFICATIONS SECTION
+     Completed freeCodeCamp learning curricula
+========================================== -->
+<section class="certifications section container page-section" id="certifications">
+
+    <div class="section-heading">
+        <p class="eyebrow">04 — LEARNING & GROWTH</p>
+        <h2>Always <span>learning.</span></h2>
+        <p>Six completed freeCodeCamp learning curricula — November 2026.</p>
+    </div>
+
+    <!-- Responsive Web Design -->
+    <div class="certification-card">
+        <div class="certification-icon">&#10003;</div>
+        <div>
+            <h3>Responsive Web Design</h3>
+            <p>
+                HTML, CSS, responsive layouts, accessibility,
+                Flexbox and CSS Grid.
+            </p>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <div class="certification-card">
+        <div class="certification-icon">&#10003;</div>
+        <div>
+            <h3>JavaScript</h3>
+            <p>
+                JavaScript programming fundamentals, problem-solving,
+                functions, objects and data structures.
+            </p>
+        </div>
+    </div>
+
+    <!-- Front-End Development Libraries -->
+    <div class="certification-card">
+        <div class="certification-icon">&#10003;</div>
+        <div>
+            <h3>Front-End Development Libraries</h3>
+            <p>
+                Front-end libraries and tools for developing
+                interactive and dynamic user interfaces.
+            </p>
+        </div>
+    </div>
+
+    <!-- Python -->
+    <div class="certification-card">
+        <div class="certification-icon">&#10003;</div>
+        <div>
+            <h3>Python</h3>
+            <p>
+                Python programming fundamentals, logical thinking
+                and problem-solving.
+            </p>
+        </div>
+    </div>
+
+    <!-- Relational Databases -->
+    <div class="certification-card">
+        <div class="certification-icon">&#10003;</div>
+        <div>
+            <h3>Relational Databases</h3>
+            <p>
+                SQL, PostgreSQL, relational database concepts and
+                structured data management.
+            </p>
+        </div>
+    </div>
+
+    <!-- Back-End Development and APIs -->
+    <div class="certification-card">
+        <div class="certification-icon">&#10003;</div>
+        <div>
+            <h3>Back-End Development and APIs</h3>
+            <p>
+                Server-side development, backend programming
+                and API fundamentals.
+            </p>
+        </div>
+    </div>
+
+    <!-- Official learning platform -->
+    <p>
+        <a
+            href="https://www.freecodecamp.org/learn/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-link"
+        >Visit freeCodeCamp ↗</a>
+    </p>
+
+</section>
+
+
+<!-- ==========================================
+     CONTACT SECTION
+     Contact details and professional opportunities
+========================================== -->
+<section class="contact section container page-section" id="contact">
+
+    <p class="eyebrow">05 — GET IN TOUCH</p>
+
+    <h2>Have a project or<br>opportunity in mind?</h2>
+
+    <p>
+        I'm interested in junior developer opportunities and connecting
+        with people who build great things.
+    </p>
+
+    <!-- Direct email contact -->
+    <a href="mailto:farooq.mtg@hotmail.com" class="button button-primary">
+        Say Hello ↗
+    </a>
+
+    <!-- Additional contact information -->
+    <div class="contact-details">
+        <a href="mailto:farooq.mtg@hotmail.com">farooq.mtg@hotmail.com</a>
+
+        <a
+            href="https://github.com/Syed-Bukhari139"
+            target="_blank"
+            rel="noopener noreferrer"
+        >GitHub ↗</a>
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- ==========================================
+     FOOTER
+     Copyright information and back-to-top link
+========================================== -->
+<footer class="footer">
+    <div class="container">
+
+        <p>© 2026 Syed Bukhari. Built with purpose and code.</p>
+
+        <a href="#home">Back to top ↑</a>
+
+    </div>
+</footer>
+
+<!-- Load portfolio navigation functionality -->
+<script src="./script.js" defer></script>
+
+</body>
+</html>
